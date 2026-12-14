@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1357-apply-discount-every-n-orders) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0152-maximum-product-subarray) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -209,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
