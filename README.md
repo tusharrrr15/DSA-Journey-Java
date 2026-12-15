@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0213-house-robber-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0213-house-robber-ii) |
 | [0238-product-of-array-except-self](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0238-product-of-array-except-self) |
 | [0704-binary-search](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0724-find-pivot-index) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0152-maximum-product-subarray) |
+| [0213-house-robber-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0213-house-robber-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
