@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0069-sqrtx) |
 | [1137-n-th-tribonacci-number](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1201-ugly-number-iii) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0062-unique-paths) |
 | [0152-maximum-product-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0213-house-robber-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1137-n-th-tribonacci-number) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
