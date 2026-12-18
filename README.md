@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0063-unique-paths-ii) |
 | [0152-maximum-product-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0162-find-peak-element) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0063-unique-paths-ii) |
 | [0152-maximum-product-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0152-maximum-product-subarray) |
 | [0213-house-robber-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0213-house-robber-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1137-n-th-tribonacci-number) |
@@ -231,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0063-unique-paths-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Memoization
