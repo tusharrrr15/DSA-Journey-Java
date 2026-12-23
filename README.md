@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2262-total-appeal-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/1357-apply-discount-every-n-orders) |
+| [2262-total-appeal-of-a-string](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/2262-total-appeal-of-a-string) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3934-smallest-unique-subarray](https://github.com/tusharrrr15/DSA-Journey-Java/tree/master/3934-smallest-unique-subarray) |
